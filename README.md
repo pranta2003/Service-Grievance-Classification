@@ -13,6 +13,7 @@ A machine learning and NLP project for classifying Bangla public service grievan
 | **Task A: Category (Deep Learning)** | BanglaBERT (7 epochs) | 93.77% | 0.9368 |
 | **Task B: Severity (3 Classes)** | BanglaBERT (Label Smoothing) | **46.12%** | **0.4410** |
 | **Task B: Binary Priority (Urgent vs. Normal)** | BanglaBERT (3 epochs) | **74.59%** | **0.5692** |
+| **Combined End-to-End Pipeline (Category + Priority)** | Linear SVM + BanglaBERT | **85.19%** (Overall) / **71.52%** (Exact Match) | — |
 
 ## End-to-End Prediction Pipeline
 The notebook includes `predict_grievance(text)` (Section 8), which chains:
